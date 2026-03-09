@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site d'Arthur</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <div id="entete-de-page">
+        <p>Site de Arthur</p>
+    </div>
+
+    <table id="bloc-menu">
+        <tr>
+            <th><a href="index2.html">Accueil</a></th>
+            <th><a href="productions.html">Productions scolaires</a></th>
+            <th><a href="passions.html">Mes passions</a></th>
+            <th><a href="videos.html">Mes vidéos</a></th>
+            <th><a href="monsitedereve.html">Mon site de rêve</a></th>
+        </tr>
+    </table>
+	
+	
+<iframe
+  src="file:///C:/Users/tunin/Desktop/site%20internet%20lycee%20html/sitedereve.html/voituresjaponaises.html"
+  title="Site embarqué"
+  width="100%"
+  height="600"
+  style="border:0;"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Accueil - Site automobile</title>
+</head>
+<body>
+
+<header>
+    <h1>Bienvenue sur le site automobile d’Arthur</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+		<li><a href="histoireautomobile.html">Histoire de l'automobile</a></li>
+        <li><a href="voituresjaponaises.html">Voitures japonaises 2000</a></li>
+        <li><a href="ferrari.html">Histoire de Ferrari</a></li>
+		<li><a href="supercarhypercar.html">Supercars et Hypercars</a></li>
+		<li><a href="tuningetprepa.html">Tuning et Préparations</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h2>Présentation générale</h2>
+    <p>Bienvenue ! Ce site vous présente des univers passionnants de l’automobile :</p>
+    <ul>
+	    <li><strong>L'histoire de l'automobile</strong>, découvrez l'automobile dans ces moindre détail, du premier moteur thermique jusqu'au dernières inovations révolutionnaires.</li>
+        <li><strong>Les voitures japonaises des années 2000</strong>, véritables icônes du tuning et de la performance.</li>
+        <li><strong>L’histoire de Ferrari</strong>, de sa création à aujourd’hui, avec ses modèles légendaires.</li>
+		<li><strong>Supercars et Hypercars </strong>, différences et présentations de ces dernières.</li>
+		<li><strong>Tuning et Préparations</strong>, présentations styles, préparateurs,...
+    </ul>
+
+    <img src="https://images8.alphacoders.com/119/1196575.jpg" alt="Honda NSX">
+</section>
+
+<footer>
+    © 2026 - Site réalisé par Arthur (élève de seconde)
+</footer>
+
+</body>
+</html>
